@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none" role="img" aria-label="Playful smiling Sour Apple character">
+  <!-- Playful waving leafy arms behind body -->
+  <path d="M58 188 C32 168, 22 142, 34 126" stroke="#195e1c" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="34" cy="122" r="14" fill="#195e1c"/>
+  <path d="M262 184 C290 158, 298 130, 286 112" stroke="#195e1c" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="286" cy="108" r="14" fill="#195e1c"/>
+  <!-- Cute little forest-green legs & shoes -->
+  <path d="M126 270 L118 308" stroke="#195e1c" stroke-width="18" stroke-linecap="round"/>
+  <path d="M196 270 L204 308" stroke="#195e1c" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="106" cy="316" rx="22" ry="12" fill="#195e1c"/>
+  <ellipse cx="216" cy="316" rx="22" ry="12" fill="#195e1c"/>
+  <!-- Curved brown stem & big forest-green leaf crown -->
+  <path d="M158 84 C162 48, 174 28, 190 18" stroke="#5e4326" stroke-width="13" stroke-linecap="round"/>
+  <path d="M164 60 C180 20, 228 16, 250 38 C230 68, 188 74, 164 60 Z" fill="#195e1c"/>
+  <path d="M174 56 Q204 42 238 40" stroke="#8ad14a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M152 64 C132 32, 92 32, 74 52 C92 78, 128 80, 152 64 Z" fill="#4b9c28"/>
+  <path d="M142 60 Q116 48 86 52" stroke="#d8f4b2" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Big plump Granny Smith Apple Body (soft flat vector, NO black outline) -->
+  <path d="M160 92 C132 62, 54 66, 44 150 C34 226, 86 286, 136 286 C148 286, 156 280, 160 274 C164 280, 172 286, 184 286 C234 286, 286 226, 276 150 C266 66, 188 62, 160 92 Z" fill="#5aa830"/>
+  <path d="M160 100 C134 72, 62 76, 52 152 C44 220, 92 276, 138 276 C148 276, 156 270, 160 264 C164 270, 172 276, 182 276 C228 276, 276 220, 268 152 C258 76, 186 72, 160 100 Z" fill="#7fc942"/>
+  <!-- Glossy crisp highlight patch -->
+  <path d="M84 128 C90 102, 114 94, 130 98" stroke="#f2fae1" stroke-width="10" stroke-linecap="round" opacity="0.72"/>
+  <circle cx="78" cy="148" r="6" fill="#f2fae1" opacity="0.72"/>
+  <!-- Pale inner face medallion -->
+  <ellipse cx="160" cy="186" rx="74" ry="56" fill="#f2fae1"/>
+  <!-- Cheeky sour-pucker / winking happy expression -->
+  <path d="M118 176 Q132 162 146 176" stroke="#195e1c" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="192" cy="176" r="10" fill="#195e1c"/>
+  <circle cx="195" cy="172" r="3.5" fill="#f2fae1"/>
+  <!-- Rosy blush cheeks -->
+  <ellipse cx="110" cy="196" rx="14" ry="8" fill="#ffd372" opacity="0.85"/>
+  <ellipse cx="210" cy="196" rx="14" ry="8" fill="#ffd372" opacity="0.85"/>
+  <!-- Big happy grin -->
+  <path d="M132 198 Q160 228 188 198" stroke="#195e1c" stroke-width="7.5" stroke-linecap="round" fill="none"/>
+  <!-- Tiny sugar-dusted green sour gummy ring held playfully -->
+  <g transform="translate(264 102) rotate(12)">
+    <circle cx="0" cy="0" r="24" stroke="#2b7a2c" stroke-width="16"/>
+    <path d="M-24 0 A24 24 0 0 1 24 0" stroke="#99d45f" stroke-width="16"/>
+    <circle cx="-12" cy="-16" r="2.5" fill="#fffdf6"/>
+    <circle cx="10" cy="-18" r="2.2" fill="#fffdf6"/>
+    <circle cx="18" cy="10" r="2.4" fill="#fffdf6"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Sour Apple candy burst">
+  <path d="M90 10 L108 58 L160 36 L124 80 L170 116 L118 114 L106 168 L78 122 L28 148 L56 96 L12 62 L66 60 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Granny Smith Apple Slice -->
+  <g transform="translate(88 86) rotate(-14)">
+    <path d="M-40 4 A40 40 0 0 0 40 4 Z" fill="#195e1c" stroke="#0e0e0e" stroke-width="2.4"/>
+    <path d="M-34 4 A34 34 0 0 0 34 4 Z" fill="#85c445"/>
+    <path d="M-28 4 A28 28 0 0 0 28 4 Z" fill="#f3fae4"/>
+    <ellipse cx="-8" cy="18" rx="3" ry="5" fill="#2b1e12"/>
+    <ellipse cx="8" cy="18" rx="3" ry="5" fill="#2b1e12"/>
+    <!-- Leaf -->
+    <ellipse cx="26" cy="-14" rx="14" ry="7" fill="#195e1c" stroke="#0e0e0e" stroke-width="2" transform="rotate(-24 26 -14)"/>
+  </g>
+  <!-- Gummy Ring -->
+  <circle cx="118" cy="54" r="15" fill="none" stroke="#195e1c" stroke-width="11"/>
+  <circle cx="118" cy="54" r="15" fill="none" stroke="#b3ec6f" stroke-width="4" stroke-dasharray="28 60"/>
+  <circle cx="56" cy="124" r="7" fill="#fef7e6" stroke="#0e0e0e" stroke-width="2"/>
+  <circle cx="132" cy="116" r="5" fill="#fef7e6" stroke="#0e0e0e" stroke-width="1.6"/>
+</svg>

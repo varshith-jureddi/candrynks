@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" role="img" aria-label="Fresh juicy peach wedge">
+  <g transform="translate(100 78) rotate(22)">
+    <!-- Outer coral peel -->
+    <path d="M-76 -6 A76 76 0 0 0 76 -6 Z" fill="#f15b40"/>
+    <!-- Mid orange-gold rim -->
+    <path d="M-66 -6 A66 66 0 0 0 66 -6 Z" fill="#ff9e4a"/>
+    <!-- Bright juicy golden peach flesh -->
+    <path d="M-54 -6 A54 54 0 0 0 54 -6 Z" fill="#ffe188"/>
+    <!-- Red-coral stone pocket center -->
+    <path d="M-24 -6 A24 24 0 0 0 24 -6 Z" fill="#f15b40" opacity="0.88"/>
+    <!-- Top cut highlight -->
+    <path d="M-54 -6 L54 -6" stroke="#fff3c9" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

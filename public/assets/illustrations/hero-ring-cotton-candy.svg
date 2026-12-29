@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Cotton Candy burst">
+  <path d="M90 10 L110 56 L160 36 L124 80 L170 116 L118 116 L104 168 L78 122 L28 148 L56 96 L12 62 L66 60 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Cotton Candy Cone -->
+  <g transform="translate(88 94) rotate(-14)">
+    <rect x="-5" y="10" width="10" height="44" rx="4" fill="#fef7e6" stroke="#0e0e0e" stroke-width="2"/>
+    <circle cx="0" cy="-8" r="24" fill="#e72f63" stroke="#0e0e0e" stroke-width="2.4"/>
+    <circle cx="-18" cy="2" r="17" fill="#f6b1cf" stroke="#0e0e0e" stroke-width="2.2"/>
+    <circle cx="18" cy="2" r="17" fill="#f6b1cf" stroke="#0e0e0e" stroke-width="2.2"/>
+    <circle cx="0" cy="-26" r="16" fill="#ff8ab5" stroke="#0e0e0e" stroke-width="2.2"/>
+    <circle cx="0" cy="-6" r="18" fill="#ff8ab5"/>
+    <path d="M-12 -18 Q0 -26 12 -14" stroke="#fef7e6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M132 52 L135 61 L144 64 L135 67 L132 76 L129 67 L120 64 L129 61 Z" fill="#fef7e6" stroke="#0e0e0e" stroke-width="1.5"/>
+  <circle cx="52" cy="118" r="6" fill="#e72f63" stroke="#0e0e0e" stroke-width="1.6"/>
+</svg>

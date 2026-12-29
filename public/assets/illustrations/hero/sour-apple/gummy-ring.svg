@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Green sour gummy ring">
+  <!-- Soft subtle depth ring underneath -->
+  <circle cx="92" cy="96" r="54" stroke="#2f7024" stroke-width="34" opacity="0.28"/>
+  <!-- Deep green bottom gummy half -->
+  <circle cx="90" cy="90" r="54" stroke="#2b7a2c" stroke-width="34"/>
+  <!-- Bright lime-white sugar-coated top half -->
+  <path d="M36 90 A54 54 0 0 1 144 90" stroke="#99d45f" stroke-width="34"/>
+  <!-- Translucent gummy glossy highlight -->
+  <path d="M46 72 A46 46 0 0 1 108 42" stroke="#f2fae1" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <!-- Sugar crystal dusting -->
+  <g fill="#fefcf6" opacity="0.9">
+    <circle cx="54" cy="56" r="2.6"/><circle cx="72" cy="40" r="2.2"/><circle cx="96" cy="34" r="2.8"/>
+    <circle cx="118" cy="44" r="2.3"/><circle cx="136" cy="64" r="2.6"/><circle cx="42" cy="84" r="2.4"/>
+    <circle cx="142" cy="94" r="2.5"/><circle cx="132" cy="118" r="2.7"/><circle cx="112" cy="138" r="2.3"/>
+    <circle cx="88" cy="144" r="2.6"/><circle cx="64" cy="134" r="2.2"/><circle cx="48" cy="112" r="2.6"/>
+    <circle cx="80" cy="50" r="1.8"/><circle cx="106" cy="48" r="1.9"/><circle cx="128" cy="80" r="2.0"/>
+    <circle cx="70" cy="126" r="1.9"/><circle cx="100" cy="130" r="1.8"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" fill="none" role="img" aria-label="Playful candrynks mascot">
+  <!-- Tilted Forest Green Cap -->
+  <g transform="translate(52 10) rotate(-24)">
+    <ellipse cx="48" cy="36" rx="46" ry="18" fill="#195e1c" stroke="#0e0e0e" stroke-width="2.5"/>
+    <path d="M16 36 C16 4, 80 4, 80 36 Z" fill="#195e1c" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="48" cy="11" r="5" fill="#ffd372" stroke="#0e0e0e" stroke-width="2"/>
+  </g>
+  <!-- Botanical Stem Below -->
+  <path d="M138 296 C142 338, 134 362, 118 376" stroke="#195e1c" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="98" cy="330" rx="30" ry="13" fill="#195e1c" stroke="#0e0e0e" stroke-width="2" transform="rotate(-30 98 330)"/>
+  <ellipse cx="172" cy="332" rx="28" ry="12" fill="#195e1c" stroke="#0e0e0e" stroke-width="2" transform="rotate(26 172 332)"/>
+  <path d="M80 322 L114 338" stroke="#acd084" stroke-width="2" stroke-linecap="round"/>
+  <path d="M154 326 L186 338" stroke="#acd084" stroke-width="2" stroke-linecap="round"/>
+  <!-- Coral Candy Blob Body -->
+  <path d="M52 120 C52 72, 128 58, 166 102 L182 40 C190 22, 224 24, 226 52 L248 26 C264 16, 286 38, 274 62 L286 244 C290 286, 232 308, 178 308 C98 326, 28 290, 32 216 Z" fill="#f15b40" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Highlight pill on top-right lobe -->
+  <path d="M204 54 C206 42, 214 42, 214 56" stroke="#fef7e6" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <!-- Sunny Face Medallion -->
+  <ellipse cx="120" cy="140" rx="50" ry="40" fill="#ffd372" stroke="#0e0e0e" stroke-width="2.5"/>
+  <!-- Expressive Wavy Smile & Eyes -->
+  <path d="M84 150 C90 120, 102 120, 105 148 M112 140 Q120 156 129 140 M136 146 C139 120, 152 120, 156 148" stroke="#e72f63" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <circle cx="95" cy="140" r="4.5" fill="#0e0e0e"/>
+  <circle cx="145" cy="138" r="4.5" fill="#0e0e0e"/>
+  <circle cx="96.5" cy="138.5" r="1.4" fill="#fef7e6"/>
+  <circle cx="146.5" cy="136.5" r="1.4" fill="#fef7e6"/>
+  <!-- Cheek blush -->
+  <ellipse cx="82" cy="156" rx="7" ry="4.5" fill="#f6b1cf" opacity="0.85"/>
+  <ellipse cx="158" cy="154" rx="7" ry="4.5" fill="#f6b1cf" opacity="0.85"/>
+  <!-- Playful Heart Doodle -->
+  <path d="M174 226 C158 190, 200 170, 212 204 C224 170, 266 190, 248 228 C236 254, 206 270, 206 270 C206 270, 186 252, 174 226 Z" stroke="#ffd372" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Cream Zigzag Stitch -->
+  <path d="M52 246 L72 224 L92 252 L112 226 L132 256" stroke="#fef7e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sparkle stars -->
+  <path d="M250 132 L254 144 L266 148 L254 152 L250 164 L246 152 L234 148 L246 144 Z" fill="#fef7e6"/>
+  <circle cx="232" cy="108" r="5" fill="#ffd372"/>
+  <circle cx="72" cy="196" r="4" fill="#fef7e6"/>
+</svg>

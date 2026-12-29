@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Candy ring sunburst badge">
+  <path d="M90 10 L108 58 L160 36 L124 80 L170 116 L118 114 L106 168 L78 122 L28 148 L56 96 L12 62 L66 60 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Crisp Dual-Tone Gummy Ring -->
+  <circle cx="90" cy="92" r="28" fill="none" stroke="#0e0e0e" stroke-width="20"/>
+  <circle cx="90" cy="92" r="28" fill="none" stroke="#e72f63" stroke-width="15"/>
+  <path d="M62 92 A28 28 0 0 1 118 92" stroke="#f6b1cf" stroke-width="15" stroke-linecap="butt"/>
+  <path d="M70 78 A24 24 0 0 1 98 66" stroke="#fef7e6" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="132" cy="52" r="6" fill="#fef7e6" stroke="#0e0e0e" stroke-width="1.8"/>
+  <circle cx="52" cy="130" r="5" fill="#88c1f8" stroke="#0e0e0e" stroke-width="1.6"/>
+</svg>

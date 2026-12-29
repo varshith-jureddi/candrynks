@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="We have what you need badge">
+  <!-- Navy Offset Shadow -->
+  <g transform="translate(6 8)" fill="#2b3d73">
+    <circle cx="124" cy="90" r="36"/>
+    <circle cx="107" cy="119" r="36"/>
+    <circle cx="73" cy="119" r="36"/>
+    <circle cx="56" cy="90" r="36"/>
+    <circle cx="73" cy="61" r="36"/>
+    <circle cx="107" cy="61" r="36"/>
+    <circle cx="90" cy="90" r="38"/>
+  </g>
+  <!-- Pink Scalloped Flower Sticker -->
+  <g fill="#f6b1cf" stroke="#0e0e0e" stroke-width="2">
+    <circle cx="124" cy="90" r="35"/>
+    <circle cx="107" cy="119" r="35"/>
+    <circle cx="73" cy="119" r="35"/>
+    <circle cx="56" cy="90" r="35"/>
+    <circle cx="73" cy="61" r="35"/>
+    <circle cx="107" cy="61" r="35"/>
+  </g>
+  <circle cx="90" cy="90" r="46" fill="#f6b1cf"/>
+  <!-- Label Copy -->
+  <g fill="#0e0e0e" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">
+    <text x="90" y="76">WE HAVE</text>
+    <text x="90" y="96">WHAT</text>
+    <text x="90" y="116">YOU NEED</text>
+  </g>
+</svg>

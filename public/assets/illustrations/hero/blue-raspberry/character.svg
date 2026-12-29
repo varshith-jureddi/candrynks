@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none" role="img" aria-label="Cool smiling Blue Raspberry character">
+  <!-- Navy waving arms -->
+  <path d="M62 184 C34 164, 22 136, 36 116" stroke="#2b3d73" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="36" cy="112" r="14" fill="#2b3d73"/>
+  <path d="M258 186 C286 164, 296 134, 284 114" stroke="#2b3d73" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="284" cy="110" r="14" fill="#2b3d73"/>
+  <!-- Legs & cool cream sneakers -->
+  <path d="M126 272 L116 306" stroke="#2b3d73" stroke-width="18" stroke-linecap="round"/>
+  <path d="M194 272 L204 306" stroke="#2b3d73" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="104" cy="316" rx="22" ry="12" fill="#2b3d73"/>
+  <ellipse cx="216" cy="316" rx="22" ry="12" fill="#2b3d73"/>
+  <!-- Leafy spiky berry crown -->
+  <path d="M160 88 L104 38 L142 78 Z" fill="#2b3d73"/>
+  <path d="M160 88 L218 36 L178 78 Z" fill="#2b3d73"/>
+  <path d="M148 86 L160 18 L174 86 Z" fill="#3f62b5"/>
+  <!-- Plump Drupelet Raspberry Cluster Body -->
+  <g fill="#2b3d73">
+    <circle cx="116" cy="118" r="46"/><circle cx="160" cy="108" r="48"/><circle cx="204" cy="118" r="46"/>
+    <circle cx="96" cy="164" r="46"/><circle cx="140" cy="160" r="48"/><circle cx="182" cy="160" r="48"/><circle cx="224" cy="164" r="46"/>
+    <circle cx="114" cy="212" r="46"/><circle cx="160" cy="212" r="48"/><circle cx="206" cy="212" r="46"/>
+    <circle cx="138" cy="248" r="40"/><circle cx="182" cy="248" r="40"/><circle cx="160" cy="260" r="38"/>
+  </g>
+  <g fill="#4f73c2">
+    <circle cx="116" cy="118" r="36"/><circle cx="160" cy="108" r="38"/><circle cx="204" cy="118" r="36"/>
+    <circle cx="96" cy="164" r="36"/><circle cx="140" cy="160" r="38"/><circle cx="182" cy="160" r="38"/><circle cx="224" cy="164" r="36"/>
+    <circle cx="114" cy="212" r="36"/><circle cx="160" cy="212" r="38"/><circle cx="206" cy="212" r="36"/>
+    <circle cx="138" cy="248" r="31"/><circle cx="182" cy="248" r="31"/><circle cx="160" cy="260" r="29"/>
+  </g>
+  <!-- Crisp sky-blue drupelet sheen highlights -->
+  <g fill="#88c1f8">
+    <circle cx="106" cy="108" r="8"/><circle cx="150" cy="98" r="8"/><circle cx="196" cy="108" r="7"/>
+    <circle cx="86" cy="154" r="7"/><circle cx="216" cy="154" r="7"/>
+    <circle cx="106" cy="204" r="7"/><circle cx="198" cy="204" r="7"/>
+    <circle cx="132" cy="242" r="6"/><circle cx="176" cy="242" r="6"/>
+  </g>
+  <!-- Bright cream retro electric shades -->
+  <path d="M90 156 H230" stroke="#fef7e6" stroke-width="8" stroke-linecap="round"/>
+  <rect x="92" y="142" width="58" height="38" rx="14" fill="#fef7e6"/>
+  <rect x="170" y="142" width="58" height="38" rx="14" fill="#fef7e6"/>
+  <rect x="100" y="150" width="42" height="22" rx="9" fill="#2b3d73"/>
+  <rect x="178" y="150" width="42" height="22" rx="9" fill="#2b3d73"/>
+  <path d="M108 158 L124 158" stroke="#88c1f8" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M186 158 L202 158" stroke="#88c1f8" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Playful cheeky grin -->
+  <path d="M126 198 Q160 230 194 198" stroke="#fef7e6" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <!-- Twisted mini sour-belt ribbon flying beside right hand -->
+  <path d="M262 74 C278 62, 290 92, 308 78" stroke="#4f82dc" stroke-width="14" stroke-linecap="round"/>
+  <path d="M262 74 C278 62, 290 92, 308 78" stroke="#d9edff" stroke-width="4" stroke-linecap="round"/>
+</svg>

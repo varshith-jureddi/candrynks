@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" fill="none" role="img" aria-label="Playful candy blossom cluster">
+  <!-- Main Coral 5-Petal Candy Flower -->
+  <g transform="translate(76 74)">
+    <ellipse cx="0" cy="-32" rx="18" ry="27" fill="#f15b40" stroke="#0e0e0e" stroke-width="2.4"/>
+    <ellipse cx="0" cy="-32" rx="18" ry="27" fill="#f15b40" stroke="#0e0e0e" stroke-width="2.4" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-32" rx="18" ry="27" fill="#f15b40" stroke="#0e0e0e" stroke-width="2.4" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-32" rx="18" ry="27" fill="#f15b40" stroke="#0e0e0e" stroke-width="2.4" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-32" rx="18" ry="27" fill="#f15b40" stroke="#0e0e0e" stroke-width="2.4" transform="rotate(288)"/>
+    <circle cx="0" cy="0" r="18" fill="#fef7e6" stroke="#0e0e0e" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="7" fill="#ffd372" stroke="#0e0e0e" stroke-width="1.8"/>
+  </g>
+  <!-- Small Satellite Accent Dot & Sparkle -->
+  <circle cx="24" cy="30" r="8" fill="#ffd372" stroke="#0e0e0e" stroke-width="2"/>
+  <path d="M126 112 L129 121 L138 124 L129 127 L126 136 L123 127 L114 124 L123 121 Z" fill="#fef7e6" stroke="#0e0e0e" stroke-width="1.6"/>
+</svg>

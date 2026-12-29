@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Blue Raspberry candy burst">
+  <path d="M90 10 L108 58 L160 36 L124 80 L170 116 L118 114 L106 168 L78 122 L28 148 L56 96 L12 62 L66 60 Z" fill="#f6b1cf" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Blue Raspberry Cluster -->
+  <g transform="translate(88 94)">
+    <path d="M0 -30 L-14 -44 L-4 -28 Z" fill="#195e1c" stroke="#0e0e0e" stroke-width="1.8"/>
+    <path d="M0 -30 L14 -42 L4 -28 Z" fill="#195e1c" stroke="#0e0e0e" stroke-width="1.8"/>
+    <circle cx="-12" cy="-12" r="13" fill="#2b3d73" stroke="#0e0e0e" stroke-width="2"/>
+    <circle cx="12" cy="-12" r="13" fill="#2b3d73" stroke="#0e0e0e" stroke-width="2"/>
+    <circle cx="-14" cy="10" r="13" fill="#2b3d73" stroke="#0e0e0e" stroke-width="2"/>
+    <circle cx="14" cy="10" r="13" fill="#2b3d73" stroke="#0e0e0e" stroke-width="2"/>
+    <circle cx="0" cy="22" r="12" fill="#2b3d73" stroke="#0e0e0e" stroke-width="2"/>
+    <circle cx="0" cy="-2" r="14" fill="#3f62b5" stroke="#0e0e0e" stroke-width="2"/>
+    <!-- Glossy highlights -->
+    <circle cx="-4" cy="-6" r="4" fill="#88c1f8"/>
+    <circle cx="10" cy="-15" r="3" fill="#88c1f8"/>
+    <circle cx="-13" cy="6" r="3" fill="#88c1f8"/>
+  </g>
+  <!-- Electric Bolt -->
+  <path d="M134 42 L116 70 H128 L118 96 L142 64 H130 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="50" cy="118" r="6" fill="#88c1f8" stroke="#0e0e0e" stroke-width="1.8"/>
+</svg>

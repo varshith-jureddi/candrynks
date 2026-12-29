@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" fill="none" role="img" aria-label="Fluffy cotton candy cloud">
+  <!-- Soft magenta outer contour (matching the can label) -->
+  <path d="M52 122 C24 122, 10 100, 18 78 C24 62, 40 54, 54 58 C58 32, 84 14, 114 18 C134 20, 152 34, 158 54 C180 48, 202 64, 204 88 C206 108, 190 122, 168 122 Z" fill="#e72f63"/>
+  <!-- Cream cloud interior -->
+  <path d="M54 113 C32 113, 21 96, 27 79 C32 66, 46 61, 61 65 C65 40, 87 24, 113 27 C131 29, 146 42, 151 62 C172 54, 193 67, 195 88 C197 103, 184 113, 166 113 Z" fill="#fef7e6"/>
+  <!-- Delicate inner blush swirl curves -->
+  <path d="M68 62 Q82 48 98 62" stroke="#f6b1cf" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 72 Q134 58 148 72" stroke="#f6b1cf" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M50 94 Q68 102 88 94" stroke="#f6b1cf" stroke-width="4.5" stroke-linecap="round" opacity="0.7"/>
+</svg>

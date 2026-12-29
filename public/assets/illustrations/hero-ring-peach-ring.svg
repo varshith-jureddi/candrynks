@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Peach Ring candy burst">
+  <path d="M90 8 L109 56 L160 34 L126 78 L172 114 L120 116 L108 168 L78 122 L28 148 L56 96 L10 62 L66 58 Z" fill="#f6b1cf" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Coral/Amber Sugar Gummy Peach Ring -->
+  <circle cx="88" cy="92" r="32" fill="none" stroke="#0e0e0e" stroke-width="22"/>
+  <circle cx="88" cy="92" r="32" fill="none" stroke="#f15b40" stroke-width="17"/>
+  <path d="M56 92 A32 32 0 0 1 120 92" stroke="#ffd372" stroke-width="17" stroke-linecap="butt"/>
+  <path d="M64 78 A28 28 0 0 1 98 62" stroke="#fef7e6" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <!-- Sugar dots -->
+  <circle cx="72" cy="108" r="2" fill="#fef7e6"/>
+  <circle cx="102" cy="112" r="2" fill="#fef7e6"/>
+  <circle cx="114" cy="96" r="2" fill="#fef7e6"/>
+  <circle cx="62" cy="86" r="2" fill="#fef7e6"/>
+  <circle cx="132" cy="54" r="6" fill="#fef7e6" stroke="#0e0e0e" stroke-width="1.8"/>
+  <circle cx="52" cy="132" r="5" fill="#ffd372" stroke="#0e0e0e" stroke-width="1.6"/>
+</svg>

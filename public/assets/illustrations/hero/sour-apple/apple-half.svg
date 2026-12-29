@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Halved green apple">
+  <!-- Stem -->
+  <path d="M108 62 C110 40, 122 24, 132 18" stroke="#5e4326" stroke-width="9" stroke-linecap="round"/>
+  <!-- Leaf -->
+  <path d="M114 48 C126 22, 162 20, 174 36 C162 56, 130 60, 114 48 Z" fill="#195e1c"/>
+  <path d="M120 46 Q142 36 164 38" stroke="#85c445" stroke-width="3" stroke-linecap="round"/>
+  <!-- Outer Granny Smith skin -->
+  <path d="M110 74 C90 52, 42 54, 34 106 C26 156, 62 198, 94 198 C102 198, 108 194, 110 190 C112 194, 118 198, 126 198 C158 198, 194 156, 186 106 C178 54, 130 52, 110 74 Z" fill="#5da632"/>
+  <path d="M110 74 C90 52, 42 54, 34 106 C26 156, 62 198, 94 198 C102 198, 108 194, 110 190 C112 194, 118 198, 126 198 C158 198, 194 156, 186 106 C178 54, 130 52, 110 74 Z" fill="#82c643" transform="translate(0 0) scale(0.95)" style="transform-origin:110px 128px"/>
+  <!-- Pale crisp flesh -->
+  <path d="M110 88 C94 68, 56 70, 49 112 C42 152, 70 184, 96 184 C103 184, 108 180, 110 176 C112 180, 117 184, 124 184 C150 184, 178 152, 171 112 C164 70, 126 68, 110 88 Z" fill="#f2fae1"/>
+  <!-- Soft cream core glow -->
+  <ellipse cx="110" cy="134" rx="28" ry="34" fill="#e5f3cb"/>
+  <!-- Seeds -->
+  <ellipse cx="98" cy="130" rx="6" ry="12" fill="#3a2818" transform="rotate(-14 98 130)"/>
+  <ellipse cx="122" cy="130" rx="6" ry="12" fill="#3a2818" transform="rotate(14 122 130)"/>
+  <circle cx="96" cy="126" r="1.8" fill="#fef7e6" opacity="0.6"/>
+  <circle cx="120" cy="126" r="1.8" fill="#fef7e6" opacity="0.6"/>
+</svg>

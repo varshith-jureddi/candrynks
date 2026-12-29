@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340" fill="none" role="img" aria-label="Floating candy clouds and flowers">
+  <!-- Tall Sky Blue Pill Oval -->
+  <ellipse cx="188" cy="170" rx="58" ry="126" fill="#88c1f8" stroke="#0e0e0e" stroke-width="2.5"/>
+  <!-- Diagonal sheen stripes -->
+  <path d="M154 90 L216 58" stroke="#fef7e6" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <path d="M148 112 L192 89" stroke="#fef7e6" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  <!-- Upper Puffy Cloud -->
+  <path d="M104 168 C104 146, 128 138, 142 149 C152 126, 188 126, 198 148 C214 143, 228 156, 224 168 Z" fill="#fefcf6" stroke="#0e0e0e" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Lower Puffy Cloud -->
+  <path d="M128 232 C128 212, 150 205, 164 216 C176 192, 214 192, 224 215 C242 210, 256 222, 252 232 Z" fill="#fefcf6" stroke="#0e0e0e" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Top Coral 5-Petal Candy Flower -->
+  <g transform="translate(86 80)">
+    <ellipse cx="0" cy="-25" rx="15" ry="21" fill="#f15b40" stroke="#0e0e0e" stroke-width="2"/>
+    <ellipse cx="0" cy="-25" rx="15" ry="21" fill="#f15b40" stroke="#0e0e0e" stroke-width="2" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-25" rx="15" ry="21" fill="#f15b40" stroke="#0e0e0e" stroke-width="2" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-25" rx="15" ry="21" fill="#f15b40" stroke="#0e0e0e" stroke-width="2" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-25" rx="15" ry="21" fill="#f15b40" stroke="#0e0e0e" stroke-width="2" transform="rotate(288)"/>
+    <circle cx="0" cy="0" r="12" fill="#fef7e6" stroke="#0e0e0e" stroke-width="2"/>
+  </g>
+  <!-- Lower Amber 5-Petal Candy Flower -->
+  <g transform="translate(48 198)">
+    <ellipse cx="0" cy="-23" rx="14" ry="19" fill="#ffd372" stroke="#0e0e0e" stroke-width="2"/>
+    <ellipse cx="0" cy="-23" rx="14" ry="19" fill="#ffd372" stroke="#0e0e0e" stroke-width="2" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-23" rx="14" ry="19" fill="#ffd372" stroke="#0e0e0e" stroke-width="2" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-23" rx="14" ry="19" fill="#ffd372" stroke="#0e0e0e" stroke-width="2" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-23" rx="14" ry="19" fill="#ffd372" stroke="#0e0e0e" stroke-width="2" transform="rotate(288)"/>
+    <circle cx="0" cy="0" r="11" fill="#fef7e6" stroke="#0e0e0e" stroke-width="2"/>
+  </g>
+  <!-- Fizz Bubbles & Stars -->
+  <circle cx="118" cy="272" r="10" fill="#f6b1cf" stroke="#0e0e0e" stroke-width="2"/>
+  <circle cx="240" cy="96" r="8" fill="#fef7e6" stroke="#0e0e0e" stroke-width="1.8"/>
+  <path d="M238 264 L242 276 L254 280 L242 284 L238 296 L234 284 L222 280 L234 276 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="1.6"/>
+</svg>

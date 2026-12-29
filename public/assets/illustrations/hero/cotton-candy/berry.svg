@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-label="Striped pink carnival berry">
+  <g transform="translate(80 82) rotate(14)">
+    <!-- Soft striped candy sphere -->
+    <circle cx="0" cy="-6" r="46" fill="#fef7e6"/>
+    <clipPath id="cc-berry">
+      <circle cx="0" cy="-6" r="46"/>
+    </clipPath>
+    <g clip-path="url(#cc-berry)">
+      <path d="M-56 -32 L56 -8 L56 12 L-56 -12 Z" fill="#f6b1cf"/>
+      <path d="M-56 4 L56 28 L56 48 L-56 24 Z" fill="#f6b1cf"/>
+      <path d="M-56 -64 L56 -40 L56 -24 L-56 -48 Z" fill="#e72f63" opacity="0.35"/>
+    </g>
+    <!-- Cute magenta berry crown puff -->
+    <g fill="#e72f63">
+      <circle cx="-14" cy="24" r="14"/>
+      <circle cx="4" cy="30" r="13"/>
+      <circle cx="22" cy="20" r="12"/>
+      <circle cx="2" cy="14" r="12"/>
+    </g>
+    <circle cx="0" cy="-6" r="46" stroke="#e72f63" stroke-width="4"/>
+  </g>
+</svg>

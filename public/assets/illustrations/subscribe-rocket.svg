@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" fill="none" role="img" aria-label="Candy delivery rocket launching">
+  <!-- Flowing Tri-Color Exhaust Flame Ribbon -->
+  <path d="M160 144 C118 158, 96 134, 58 154 C24 170, 10 218, -22 252 L36 278 C84 246, 102 214, 144 208 C166 204, 178 180, 180 166 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M162 156 C126 168, 102 150, 66 174 C38 192, 26 226, 0 256 L34 272 C72 242, 94 212, 138 200 Z" fill="#f6b1cf"/>
+  <path d="M164 166 C134 178, 110 164, 78 190 C56 208, 46 232, 24 258 L44 268 C74 242, 100 216, 146 196 Z" fill="#e72f63"/>
+  <!-- Sparkles around plume -->
+  <path d="M88 106 L92 116 L102 120 L92 124 L88 134 L84 124 L74 120 L84 116 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="1.5"/>
+  <circle cx="116" cy="242" r="7" fill="#88c1f8" stroke="#0e0e0e" stroke-width="1.8"/>
+  <circle cx="62" cy="116" r="5" fill="#f15b40"/>
+  <!-- Rocket Body rotated 42deg -->
+  <g transform="translate(218 106) rotate(42)">
+    <!-- Fins -->
+    <path d="M-38 30 L-66 76 L-22 68 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M38 30 L66 76 L22 68 Z" fill="#ffd372" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Center Fin Ridge -->
+    <path d="M0 38 L-8 80 L8 80 Z" fill="#f15b40" stroke="#0e0e0e" stroke-width="2"/>
+    <!-- Main Hull -->
+    <path d="M0 -92 C38 -48, 44 24, 36 72 L-36 72 C-44 24, -38 -48, 0 -92 Z" fill="#2b3d73" stroke="#0e0e0e" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Nose Cone Stripe -->
+    <path d="M-21 -56 Q0 -48 21 -56 L10 -78 Q0 -90 -10 -78 Z" fill="#f15b40" stroke="#0e0e0e" stroke-width="2"/>
+    <!-- Specular Highlights -->
+    <path d="M-22 -22 L-19 14" stroke="#fef7e6" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-18" cy="28" r="3.5" fill="#fef7e6"/>
+    <!-- Porthole Window -->
+    <circle cx="0" cy="-14" r="25" fill="#88c1f8" stroke="#0e0e0e" stroke-width="2.5"/>
+    <path d="M-16 -20 Q-2 -4 4 -22 Q14 -32 18 -12 Q14 6 -6 4 Q-20 0 -16 -20 Z" fill="#fefcf6"/>
+    <circle cx="0" cy="-14" r="25" stroke="#fef7e6" stroke-width="1.5" stroke-dasharray="6 40" stroke-dashoffset="4"/>
+    <!-- Exhaust Nozzle Rim -->
+    <rect x="-26" y="70" width="52" height="12" rx="5" fill="#f15b40" stroke="#0e0e0e" stroke-width="2.2"/>
+  </g>
+</svg>

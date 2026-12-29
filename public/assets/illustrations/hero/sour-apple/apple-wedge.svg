@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none" role="img" aria-label="Sliced Granny Smith apple wedge">
+  <g transform="translate(100 84) rotate(-22)">
+    <!-- Dark green outer peel -->
+    <path d="M-76 -10 A76 76 0 0 0 76 -10 Z" fill="#469126"/>
+    <!-- Mid bright skin rim -->
+    <path d="M-67 -10 A67 67 0 0 0 67 -10 Z" fill="#82c643"/>
+    <!-- Crisp cream apple flesh -->
+    <path d="M-58 -10 A58 58 0 0 0 58 -10 Z" fill="#f2fae1"/>
+    <!-- Subtle inner cut surface -->
+    <path d="M-58 -10 L58 -10 L46 -22 L-46 -22 Z" fill="#e3f1c8"/>
+    <!-- Seeds -->
+    <ellipse cx="-14" cy="16" rx="5.5" ry="10.5" fill="#3a2818" transform="rotate(-16 -14 16)"/>
+    <ellipse cx="14" cy="16" rx="5.5" ry="10.5" fill="#3a2818" transform="rotate(16 14 16)"/>
+  </g>
+</svg>

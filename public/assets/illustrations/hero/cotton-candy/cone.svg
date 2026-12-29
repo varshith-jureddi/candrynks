@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" fill="none" role="img" aria-label="Fluffy pink cotton candy cone">
+  <g transform="translate(100 124) rotate(-12)">
+    <!-- Paper cone stick -->
+    <rect x="-10" y="28" width="20" height="92" rx="8" fill="#e72f63"/>
+    <rect x="-5" y="30" width="10" height="86" rx="5" fill="#fef7e6"/>
+    <!-- Fluffy outer magenta contour -->
+    <path d="M-54 14 C-66 -12, -48 -42, -26 -46 C-26 -72, 0 -92, 10 -106 C20 -92, 46 -72, 44 -42 C68 -36, 72 2, 50 22 C44 48, -42 48, -54 14 Z" fill="#e72f63"/>
+    <!-- Inner soft pastel-pink spun sugar fill -->
+    <path d="M-44 10 C-54 -12, -38 -36, -18 -40 C-18 -64, 2 -80, 10 -92 C18 -78, 36 -62, 34 -36 C56 -30, 60 0, 42 16 C36 38, -34 38, -44 10 Z" fill="#ff9cc2"/>
+    <!-- Subtle cream-pink highlight swirls -->
+    <path d="M-24 -22 Q-4 -40 16 -24" stroke="#ffe4f0" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-30 8 Q0 -6 28 8" stroke="#ffe4f0" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-6 -56 Q6 -66 16 -52" stroke="#ffe4f0" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

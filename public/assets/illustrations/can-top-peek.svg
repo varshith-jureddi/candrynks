@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 152" fill="none" role="img" aria-label="Open aluminum candy soda can top">
+  <!-- Can Upper Body -->
+  <path d="M18 152 L22 92 C24 72, 42 58, 52 54 L228 54 C238 58, 256 72, 258 92 L262 152 Z" fill="#acd084" stroke="#0e0e0e" stroke-width="2"/>
+  <!-- Forest Green Collar Band -->
+  <path d="M22 96 C24 76, 40 62, 52 58 L228 58 C240 62, 256 76, 258 96 L260 126 L20 126 Z" fill="#195e1c"/>
+  <text x="140" y="106" text-anchor="middle" fill="#fef7e6" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.8">CANDY SODA • SOUR APPLE</text>
+  <!-- Brushed Rolled Aluminum Rim -->
+  <ellipse cx="140" cy="56" rx="90" ry="19" fill="#cfd4da" stroke="#0e0e0e" stroke-width="2"/>
+  <ellipse cx="140" cy="55" rx="80" ry="14" fill="#eceff2" stroke="#6b7280" stroke-width="1.2"/>
+  <!-- Highlight arc -->
+  <path d="M72 52 A76 11 0 0 1 168 42" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Open Sip Hole -->
+  <ellipse cx="164" cy="55" rx="34" ry="8.5" fill="#1f1f1f"/>
+  <!-- Rivet -->
+  <ellipse cx="136.5" cy="55" rx="8" ry="3.5" fill="#cfd4da" stroke="#4b5563" stroke-width="1"/>
+  <!-- Lifted Pull-Tab -->
+  <g transform="translate(131 6)">
+    <rect x="0" y="0" width="11" height="48" rx="5.5" fill="#dfe3e8" stroke="#0e0e0e" stroke-width="1.6"/>
+    <ellipse cx="5.5" cy="14" rx="2.8" ry="8.5" fill="#fef7e6" stroke="#4b5563" stroke-width="1.1"/>
+    <line x1="3" y1="28" x2="3" y2="41" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

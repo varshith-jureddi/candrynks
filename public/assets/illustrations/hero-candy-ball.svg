@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" fill="none" role="img" aria-label="Striped candy orb accent">
+  <circle cx="65" cy="65" r="46" fill="#2b3d73" stroke="#0e0e0e" stroke-width="2.5"/>
+  <!-- Crisp cream candy swirl stripes -->
+  <path d="M19 65 H111" stroke="#fef7e6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M65 19 V111" stroke="#fef7e6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M31 32 C52 50, 52 80, 31 98" stroke="#fef7e6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M99 32 C78 50, 78 80, 99 98" stroke="#fef7e6" stroke-width="4" stroke-linecap="round"/>
+  <!-- Subtle specular arc -->
+  <path d="M40 38 A36 36 0 0 1 66 28" stroke="#88c1f8" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Fizz satellite bubbles -->
+  <circle cx="114" cy="24" r="6" fill="#fef7e6" stroke="#0e0e0e" stroke-width="2"/>
+  <circle cx="18" cy="108" r="5" fill="#ffd372" stroke="#0e0e0e" stroke-width="1.8"/>
+</svg>

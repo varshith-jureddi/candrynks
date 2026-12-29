@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" fill="none" role="img" aria-label="Dreamy smiling Cotton Candy cloud character">
+  <!-- Striped pink cone stem below character -->
+  <rect x="150" y="218" width="40" height="106" rx="16" fill="#e72f63"/>
+  <rect x="158" y="220" width="24" height="96" rx="10" fill="#fef7e6"/>
+  <path d="M158 248 L182 238 M158 274 L182 264 M158 300 L182 290" stroke="#f6b1cf" stroke-width="8" stroke-linecap="round"/>
+  <!-- Cute waving pink arms -->
+  <path d="M62 178 C32 162, 20 132, 34 114" stroke="#e72f63" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="34" cy="110" r="13" fill="#e72f63"/>
+  <path d="M278 176 C306 152, 314 126, 300 108" stroke="#e72f63" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="300" cy="104" r="13" fill="#e72f63"/>
+  <!-- Big Fluffy Spun-Sugar Cotton Candy Cloud Character -->
+  <path d="M84 236 C42 236, 18 198, 32 162 C40 138, 60 124, 78 128 C78 86, 114 48, 160 46 C164 30, 178 24, 190 42 C230 48, 258 84, 260 124 C284 120, 314 148, 310 186 C306 220, 276 236, 244 236 Z" fill="#e72f63"/>
+  <path d="M88 224 C52 224, 32 194, 44 162 C52 142, 70 132, 88 136 C88 96, 120 62, 164 58 C170 42, 180 40, 186 56 C222 62, 248 94, 248 134 C272 128, 298 152, 296 184 C292 212, 268 224, 240 224 Z" fill="#ffa3c7"/>
+  <!-- Fluffy cream spun-sugar center cloud patch -->
+  <path d="M98 198 C82 198, 76 178, 86 164 C94 134, 126 116, 162 118 C196 114, 232 132, 240 162 C254 176, 246 198, 228 198 Z" fill="#fef7e6"/>
+  <!-- Soft pink inner swirl highlights -->
+  <path d="M114 88 Q144 68 176 86" stroke="#ffe4f0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M204 102 Q226 96 234 118" stroke="#ffe4f0" stroke-width="9" stroke-linecap="round"/>
+  <!-- Sweet happy smiling face -->
+  <path d="M118 156 Q132 142 146 156" stroke="#e72f63" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M188 156 Q202 142 216 156" stroke="#e72f63" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="110" cy="172" rx="14" ry="8" fill="#f6b1cf"/>
+  <ellipse cx="224" cy="172" rx="14" ry="8" fill="#f6b1cf"/>
+  <path d="M144 170 Q167 194 190 170" stroke="#e72f63" stroke-width="7" stroke-linecap="round" fill="none"/>
+</svg>

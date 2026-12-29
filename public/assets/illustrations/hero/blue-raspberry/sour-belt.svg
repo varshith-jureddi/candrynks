@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" role="img" aria-label="Twisted blue sour belt candy ribbon">
+  <g transform="rotate(-14 120 80)">
+    <!-- Deep navy ribbon border -->
+    <path d="M18 112 C48 134, 86 54, 122 82 C158 110, 184 36, 224 52" stroke="#2b3d73" stroke-width="44" stroke-linecap="round" fill="none"/>
+    <!-- Mid electric blue candy ribbon -->
+    <path d="M18 112 C48 134, 86 54, 122 82 C158 110, 184 36, 224 52" stroke="#4f82dc" stroke-width="32" stroke-linecap="round" fill="none"/>
+    <!-- Pale cream-blue center stripe -->
+    <path d="M18 112 C48 134, 86 54, 122 82 C158 110, 184 36, 224 52" stroke="#d9edff" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <!-- Sour sugar crystals -->
+    <g fill="#ffffff" opacity="0.92">
+      <circle cx="34" cy="108" r="2.2"/><circle cx="52" cy="112" r="2.0"/><circle cx="72" cy="96" r="2.4"/>
+      <circle cx="94" cy="76" r="2.2"/><circle cx="118" cy="78" r="2.5"/><circle cx="144" cy="90" r="2.2"/>
+      <circle cx="168" cy="74" r="2.3"/><circle cx="192" cy="54" r="2.1"/><circle cx="212" cy="50" r="2.4"/>
+      <circle cx="62" cy="102" r="1.8"/><circle cx="134" cy="88" r="1.8"/><circle cx="182" cy="60" r="1.9"/>
+    </g>
+  </g>
+</svg>
